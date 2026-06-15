@@ -1,0 +1,2 @@
+Course: CS 483 Analysis of Algorithms
+Review: Unlike the heavy coding projects of 310 or 367, CS 483 is intensely mathematical and theoretical. You will be proving algorithm runtimes, dynamic programming paradigms, and graph theories. Professor Ivan is highly recommended and considered goated by seniors. He explains mathematical concepts intuitively and structures his exams fairly. If you struggle with discrete math or formal logic proofs, this class will be a major bottleneck. Do not fall behind on homework sets because exam questions mirror those sets closely.
